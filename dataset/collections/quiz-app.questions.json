@@ -1,0 +1,1836 @@
+[{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaa1"
+  },
+  "question": "What is the purpose of a hash table in data structures?",
+  "options": {
+    "a": "To store data in a sorted manner",
+    "b": "To implement priority queues",
+    "c": "To provide constant-time access to elements",
+    "d": "To sort elements efficiently"
+  },
+  "correctOption": "c",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594445+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaa2"
+  },
+  "question": "Which data structure is used to implement a LIFO behavior?",
+  "options": {
+    "a": "Queue",
+    "b": "Stack",
+    "c": "Heap",
+    "d": "Tree"
+  },
+  "correctOption": "b",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594462+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaa3"
+  },
+  "question": "What is the time complexity of finding an element in a binary search tree?",
+  "options": {
+    "a": "O(n)",
+    "b": "O(nlogn)",
+    "c": "O(log n)",
+    "d": "O(n^2)"
+  },
+  "correctOption": "c",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594469+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaa4"
+  },
+  "question": "Which data structure is suitable for implementing a breadth-first search (BFS) algorithm?",
+  "options": {
+    "a": "Queue",
+    "b": "Stack",
+    "c": "LinkedList",
+    "d": "Heap"
+  },
+  "correctOption": "a",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594474+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaa5"
+  },
+  "question": "Which data structure is typically used to implement a priority queue?",
+  "options": {
+    "a": "Heap",
+    "b": "Stack",
+    "c": "Queue",
+    "d": "LinkedList"
+  },
+  "correctOption": "a",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594480+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaa6"
+  },
+  "question": "What is the time complexity of searching for an element in a hash table with a good hash function?",
+  "options": {
+    "a": "O(n)",
+    "b": "O(nlogn)",
+    "c": "O(n^2)",
+    "d": "O(1)"
+  },
+  "correctOption": "d",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594485+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaa7"
+  },
+  "question": "Which data structure is used to implement a disjoint-set data structure efficiently?",
+  "options": {
+    "a": "Array ",
+    "b": "Heap",
+    "c": "Disjoint-Set Forest",
+    "d": "Linked List"
+  },
+  "correctOption": "c",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594489+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaa8"
+  },
+  "question": "What is the time complexity of finding the shortest path in a weighted graph using Dijkstra's algorithm?",
+  "options": {
+    "a": "O(E log V)",
+    "b": "O( E )",
+    "c": "O(V)",
+    "d": "O(V log V)"
+  },
+  "correctOption": "a",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594493+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaa9"
+  },
+  "question": "Which algorithm is used to find the strongly connected components in a directed graph?",
+  "options": {
+    "a": "Dijkstra's Algorithm",
+    "b": "Prim's Algorithm",
+    "c": "Bellman-Ford Algorithm",
+    "d": "Tarjan's Algorithm"
+  },
+  "correctOption": "d",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594498+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaaa"
+  },
+  "question": "What is the time complexity of the best-case scenario for quicksort?",
+  "options": {
+    "a": "O(n)",
+    "b": "O(nlogn)",
+    "c": "O(n^2)",
+    "d": "O(log n)"
+  },
+  "correctOption": "b",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594502+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaab"
+  },
+  "question": "What is the time complexity of inserting an element in a heap data structure?",
+  "options": {
+    "a": "O(n)",
+    "b": "O(nlogn)",
+    "c": "O(1)",
+    "d": "O(log n)"
+  },
+  "correctOption": "d",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594507+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaac"
+  },
+  "question": "Which data structure is used to implement a cache with a least recently used (LRU) eviction policy?",
+  "options": {
+    "a": "Queue",
+    "b": "Stack",
+    "c": "LinkedList",
+    "d": "Hash Table"
+  },
+  "correctOption": "b",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594511+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaad"
+  },
+  "question": "What is the purpose of the HAVING clause in SQL?",
+  "options": {
+    "a": "To filter rows based on a specified condition",
+    "b": "To group rows that have the same values into summary rows",
+    "c": "To filter groups based on a specified condition",
+    "d": "To sort the result set in ascending or descending order"
+  },
+  "correctOption": "c",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594516+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaae"
+  },
+  "question": "What is the purpose of the JOIN clause in SQL?",
+  "options": {
+    "a": "To combine rows from two or more tables based on a related column between them",
+    "b": "To filter rows based on a specified condition",
+    "c": "To group rows that have the same values into summary rows",
+    "d": "To sort the result set in ascending or descending order"
+  },
+  "correctOption": "a",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594521+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaaf"
+  },
+  "question": "What is the purpose of the __init__ method in Python?",
+  "options": {
+    "a": "To define a constructor for a class",
+    "b": "To define a destructor for a class",
+    "c": "To define a static method for a class",
+    "d": "To define a class method"
+  },
+  "correctOption": "a",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594526+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aab0"
+  },
+  "question": "What is the purpose of the final keyword in Java?",
+  "options": {
+    "a": "To declare a constant variable",
+    "b": "To prevent method overriding",
+    "c": "To prevent class inheritance",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594530+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aab1"
+  },
+  "question": "What is the primary goal of machine learning?",
+  "options": {
+    "a": " To program computers without human intervention",
+    "b": "To enable computers to learn from data and improve performance over time",
+    "c": "To create AI systems that can outperform humans",
+    "d": "To develop complex algorithms for data processing"
+  },
+  "correctOption": "b",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594536+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aab2"
+  },
+  "question": "What is the process of preparing raw data by cleaning transforming and normalizing it for machine learning?",
+  "options": {
+    "a": "Data Preprocessing",
+    "b": "Data Engineering",
+    "c": "Data Wrangling",
+    "d": "Data Augmentation"
+  },
+  "correctOption": "a",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594540+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aab3"
+  },
+  "question": "What is the worst-case time complexity of quicksort?",
+  "options": {
+    "a": "O(n)",
+    "b": "O(nlogn)",
+    "c": "O(n^2)",
+    "d": "O(log n)"
+  },
+  "correctOption": "c",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594547+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aab4"
+  },
+  "question": "Which data structure is used in Depth First Search (DFS) algorithm?",
+  "options": {
+    "a": "Queue",
+    "b": "Stack",
+    "c": "Heap",
+    "d": "Linked List"
+  },
+  "correctOption": "b",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594551+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aab5"
+  },
+  "question": "What is the time complexity of inserting an element at the end of an array?",
+  "options": {
+    "a": "O(1)",
+    "b": "O(nlogn)",
+    "c": "O(log n)",
+    "d": "O(n)"
+  },
+  "correctOption": "a",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594555+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aab6"
+  },
+  "question": "Which data structure is best suited for implementing a recursive algorithm?",
+  "options": {
+    "a": "Stack",
+    "b": "Queue",
+    "c": "Array",
+    "d": "Linked List"
+  },
+  "correctOption": "a",
+  "level": 1,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594561+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aab7"
+  },
+  "question": "What is the purpose of the super() function in Python",
+  "options": {
+    "a": "To call a method in a parent class from a child class",
+    "b": "To create a new instance of a class",
+    "c": "To define a class method",
+    "d": "To define a static method"
+  },
+  "correctOption": "a",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594565+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aab8"
+  },
+  "question": "What is the time complexity of the binary search algorithm?",
+  "options": {
+    "a": "O(n)",
+    "b": "O(nlogn)",
+    "c": "O(n^2)",
+    "d": "O(log n)"
+  },
+  "correctOption": "d",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594569+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aab9"
+  },
+  "question": "What is the purpose of the abstract keyword in Java?",
+  "options": {
+    "a": "To declare an abstract class",
+    "b": "To declare an abstract method",
+    "c": "To declare an interface",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594573+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaba"
+  },
+  "question": "What is the purpose of the virtual keyword in C++?",
+  "options": {
+    "a": "To declare a virtual function",
+    "b": "To declare a pure virtual function",
+    "c": "To declare a virtual base class",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594578+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aabb"
+  },
+  "question": "What is the purpose of the interface keyword in Java?",
+  "options": {
+    "a": "To define a contract for classes to implement",
+    "b": "To define a class that cannot be instantiated",
+    "c": "To define a class that can be extended by other classes",
+    "d": "To define a class that can be used as a template for creating objects"
+  },
+  "correctOption": "a",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594584+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aabc"
+  },
+  "question": "What is the purpose of the yield statement in Python?",
+  "options": {
+    "a": "To exit a function and return a value",
+    "b": "To pause the execution of a function and return a value",
+    "c": "To raise an exception in a function",
+    "d": "To define a generator function"
+  },
+  "correctOption": "b",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594589+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aabd"
+  },
+  "question": "What is the primary function of a switch in a network?",
+  "options": {
+    "a": "To provide a firewall",
+    "b": "To connect multiple networks",
+    "c": "To forward data packets to the appropriate device",
+    "d": "To convert data from analog to digital"
+  },
+  "correctOption": "c",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594595+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aabe"
+  },
+  "question": "What is the primary purpose of a database management system (DBMS)?",
+  "options": {
+    "a": "To provide a user interface for the database",
+    "b": "To store data in the database",
+    "c": "To manage and manipulate data in the database",
+    "d": "To provide security for the database"
+  },
+  "correctOption": "c",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594599+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aabf"
+  },
+  "question": "What is the purpose of the continue statement in a loop?",
+  "options": {
+    "a": "To exit the current iteration of the loop",
+    "b": "To exit the entire loop",
+    "c": "To continue to the next iteration of the loop",
+    "d": "To skip the current iteration of the loop"
+  },
+  "correctOption": "d",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594604+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aac0"
+  },
+  "question": "What is the purpose of the static keyword in C++?",
+  "options": {
+    "a": "To declare a variable with global scope",
+    "b": "To declare a variable with local scope",
+    "c": "To declare a variable with static storage duration",
+    "d": "To declare a variable with dynamic storage duration"
+  },
+  "correctOption": "c",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594609+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aac1"
+  },
+  "question": "What is the name of the technique used to deal with overfitting in machine learning models?",
+  "options": {
+    "a": "Underfitting",
+    "b": "Regularization",
+    "c": "Feature Engineering",
+    "d": "Cross-validation"
+  },
+  "correctOption": "b",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594614+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aac2"
+  },
+  "question": "What is the process of feeding a machine learning model with data to adjust its internal parameters and improve performance?",
+  "options": {
+    "a": "Model Validation",
+    "b": "Model Optimization",
+    "c": "Model Training",
+    "d": "Model Testing"
+  },
+  "correctOption": "c",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594618+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aac3"
+  },
+  "question": "What is the purpose of the lambda keyword in Python?",
+  "options": {
+    "a": "To define a function with a single expression",
+    "b": "To define a function with multiple expressions",
+    "c": "To define a function with a name",
+    "d": "To define a function with a return statement"
+  },
+  "correctOption": "a",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594623+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aac4"
+  },
+  "question": "What is the purpose of the try-except block in Python?",
+  "options": {
+    "a": "To handle exceptions that may occur during the execution of a program",
+    "b": "To define a function that may raise an exception",
+    "c": "To define a module that may raise an exception",
+    "d": "To define a class that may raise an exception"
+  },
+  "correctOption": "a",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594629+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aac5"
+  },
+  "question": "What is the purpose of feature scaling in machine learning?",
+  "options": {
+    "a": "To normalize the range of independent variables",
+    "b": "To add new features to the dataset",
+    "c": "To reduce the number of features",
+    "d": "To remove outliers from the dataset"
+  },
+  "correctOption": "a",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594634+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aac6"
+  },
+  "question": "What is the purpose of the bias term in a machine learning model?",
+  "options": {
+    "a": "To introduce randomness into the model",
+    "b": "To shift the decision boundary of the model",
+    "c": "To control the complexity of the model",
+    "d": "To provide a constant offset for the model's predictions"
+  },
+  "correctOption": "d",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594640+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aac7"
+  },
+  "question": "What is the purpose of the activation function in an artificial neural network?",
+  "options": {
+    "a": "To introduce non-linearity into the model",
+    "b": "To control the learning rate of the model",
+    "c": "To prevent overfitting in the model",
+    "d": "To initialize the weights of the model"
+  },
+  "correctOption": "a",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594645+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aac8"
+  },
+  "question": "What is the purpose of the validation set in machine learning?",
+  "options": {
+    "a": "To train the model",
+    "b": "To evaluate the performance of the model during training",
+    "c": "To tune the hyperparameters of the model",
+    "d": "To test the final performance of the model"
+  },
+  "correctOption": "c",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594650+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aac9"
+  },
+  "question": "What is the purpose of the break statement in a loop?",
+  "options": {
+    "a": "To exit the current iteration of the loop",
+    "b": "To exit the entire loop",
+    "c": "To skip the current iteration of the loop",
+    "d": "To continue to the next iteration of the loop"
+  },
+  "correctOption": "b",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594655+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaca"
+  },
+  "question": "What is the purpose of the const keyword in C++?",
+  "options": {
+    "a": "To declare a constant variable",
+    "b": "To declare a static variable",
+    "c": "To declare a pointer to a constant variable",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594659+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aacb"
+  },
+  "question": "What is the purpose of the regularization parameter in a machine learning model?",
+  "options": {
+    "a": "To control the complexity of the model",
+    "b": "To introduce non-linearity into the model",
+    "c": "To prevent overfitting in the model",
+    "d": "To tune the learning rate of the model"
+  },
+  "correctOption": "a",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594664+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aacc"
+  },
+  "question": "What is the purpose of the learning rate in a machine learning model?",
+  "options": {
+    "a": "To control the step size during optimization",
+    "b": "To prevent overfitting in the model",
+    "c": "To initialize the weights of the model",
+    "d": "To introduce randomness into the model"
+  },
+  "correctOption": "a",
+  "level": 2,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594669+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aacd"
+  },
+  "question": "What is the key difference between public and private inheritance in C++?",
+  "options": {
+    "a": "Public inheritance preserves base class member access but private does not",
+    "b": "Private inheritance is more memory efficient than public inheritance",
+    "c": "There is no difference they are the same thing",
+    "d": "Private inheritance allows accessing private members but public does not"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594693+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aace"
+  },
+  "question": "In the context of machine learning what is overfitting?",
+  "options": {
+    "a": "When a model performs well on training data but poorly on new data",
+    "b": "When a model fails to capture underlying patterns in data",
+    "c": "When a model is too simple to learn from data effectively",
+    "d": "When a model has high bias and high variance"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594700+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aacf"
+  },
+  "question": "What is the key difference between GPU and CPU?",
+  "options": {
+    "a": "GPUs are better for parallel processing & CPUs are better for serial processing",
+    "b": "GPUs consume more power than CPUs",
+    "c": "GPUs are faster than CPUs for all types of computations",
+    "d": "There is no difference they are interchangeable"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594705+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aad0"
+  },
+  "question": "What is the purpose of the volatile keyword in C/C++?",
+  "options": {
+    "a": "To declare a global variable",
+    "b": "To prevent compiler optimizations that reorder operations",
+    "c": "To create a thread-safe variable",
+    "d": "To indicate that a value may change unexpectedly"
+  },
+  "correctOption": "d",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594710+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aad1"
+  },
+  "question": "In the context of operating systems what is thrashing?",
+  "options": {
+    "a": "Excessive swapping of processes between main memory and disk",
+    "b": "A type of memory leak caused by frequent allocation and deallocation",
+    "c": "A condition where the CPU is constantly busy but no processes are making progress",
+    "d": "A security vulnerability that allows unauthorized access to system resources"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594715+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aad2"
+  },
+  "question": "What is the purpose of the static keyword in Java?",
+  "options": {
+    "a": "To declare a static method",
+    "b": "To create a singleton class",
+    "c": "To allocate memory for a variable at compile-time",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594721+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aad3"
+  },
+  "question": "In the context of databases what is denormalization?",
+  "options": {
+    "a": "The process of optimizing the database for better read performance",
+    "b": "The process of removing redundant data from a database",
+    "c": "The process of converting data into a more readable format",
+    "d": "The process of creating additional indexes for faster queries"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594726+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aad4"
+  },
+  "question": "What is the purpose of the final keyword in Java?",
+  "options": {
+    "a": "To declare a constant variable",
+    "b": "To prevent a class from being subclassed",
+    "c": "To create an immutable object",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594730+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aad5"
+  },
+  "question": "In the context of computer networks what is a NAT (Network Address Translation)?",
+  "options": {
+    "a": "A protocol for translating private IP addresses to public IP addresses",
+    "b": "A type of firewall used to protect networks from unauthorized access",
+    "c": "A technique for load balancing network traffic across multiple servers",
+    "d": "A method for compressing network data to reduce bandwidth usage"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594737+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aad6"
+  },
+  "question": "What is the main purpose of a Trie data structure?",
+  "options": {
+    "a": "Efficient information retrieval",
+    "b": "Efficient sorting of data",
+    "c": "Efficient searching of keys",
+    "d": "Efficient compression of data"
+  },
+  "correctOption": "c",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594741+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aad7"
+  },
+  "question": "What is the purpose of the virtual keyword in C++?",
+  "options": {
+    "a": "To create a pure virtual function",
+    "b": "To overload operators",
+    "c": "To declare a friend function",
+    "d": "To create a virtual base class"
+  },
+  "correctOption": "d",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594746+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aad8"
+  },
+  "question": "What is the main difference between a stack and a queue?",
+  "options": {
+    "a": "Stacks are static & queues are dynamic data structures",
+    "b": " Stacks follow LIFO order & queues follow FIFO order",
+    "c": " Stacks can only store integers & queues can store any data type",
+    "d": "There is no difference & they are the same thing"
+  },
+  "correctOption": "b",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594751+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aad9"
+  },
+  "question": "What is the primary purpose of a compiler in programming?",
+  "options": {
+    "a": "To convert high-level language into machine language",
+    "b": "To find errors in the program",
+    "c": "To provide a user interface for the program",
+    "d": "To document the program"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594755+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aada"
+  },
+  "question": "What is the primary function of a router in a network?",
+  "options": {
+    "a": " To provide a firewall",
+    "b": "To connect multiple networks",
+    "c": "To amplify the signal",
+    "d": "To forward data packets to the appropriate device"
+  },
+  "correctOption": "b",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594763+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aadb"
+  },
+  "question": "What is the primary purpose of a load balancer in a network?",
+  "options": {
+    "a": "To provide a firewall",
+    "b": "To connect multiple networks",
+    "c": " To distribute network traffic evenly across multiple servers",
+    "d": "To convert data from analog to digital"
+  },
+  "correctOption": "c",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594767+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aadc"
+  },
+  "question": "What is the primary purpose of normalization in a database?",
+  "options": {
+    "a": "To reduce data redundancy and improve data integrity",
+    "b": "To increase data redundancy and improve data security",
+    "c": "To provide a user interface for the database",
+    "d": "To store data in the database"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594773+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aadd"
+  },
+  "question": "What is the primary purpose of a cache in computing?",
+  "options": {
+    "a": "To provide a backup for the data",
+    "b": "To store data permanently",
+    "c": "To provide security for the data",
+    "d": "To provide temporary storage for frequently used data"
+  },
+  "correctOption": "d",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594778+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aade"
+  },
+  "question": "In the context of databases what is an index?",
+  "options": {
+    "a": "A data structure used to optimize search and retrieval operations",
+    "b": "A type of database query used for data manipulation",
+    "c": "A technique for securing sensitive data in a database",
+    "d": "A method for compressing data in a database to save storage space"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594783+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aadf"
+  },
+  "question": "What is the purpose of the finally block in Java exception handling?",
+  "options": {
+    "a": "To define an alternative execution path",
+    "b": "To execute code regardless of whether an exception is thrown or not",
+    "c": "To handle a specific type of exception",
+    "d": "To explicitly throw an exception"
+  },
+  "correctOption": "b",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594788+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aae0"
+  },
+  "question": "What is the key difference between depth-first search (DFS) and breadth-first search (BFS)?",
+  "options": {
+    "a": "DFS explores as far as possible along each branch before backtracking & BFS explores all nodes at the current depth before moving to the next level",
+    "b": "DFS is more memory-efficient than BFS",
+    "c": "BFS is guaranteed to find the shortest path & DFS is not",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594793+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aae1"
+  },
+  "question": "In the context of computer architecture what is pipelining?",
+  "options": {
+    "a": "A technique to improve CPU performance by breaking down instruction execution into a series of smaller steps",
+    "b": "A way to connect multiple CPUs to increase processing power",
+    "c": "A method for compressing data to improve storage efficiency",
+    "d": "A parallel processing technique used in GPUs"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594799+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aae2"
+  },
+  "question": "What is the purpose of the friend keyword in C++?",
+  "options": {
+    "a": "To declare a function or class as a friend of another class",
+    "b": "To create a friendship between two objects",
+    "c": "To overload operators for a class",
+    "d": "To optimize a function for better performance"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594804+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aae3"
+  },
+  "question": "In the context of machine learning what is a convolutional neural network (CNN)?",
+  "options": {
+    "a": "A type of neural network used for image classification and recognition",
+    "b": "A neural network designed for time series forecasting",
+    "c": "A type of unsupervised learning algorithm for clustering",
+    "d": "A type of supervised learning"
+  },
+  "correctOption": "a",
+  "level": 3,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594809+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aae4"
+  },
+  "question": "In a binary search tree which operation is used to find the minimum element?",
+  "options": {
+    "a": "findMin()",
+    "b": "getMin()",
+    "c": "minElement()",
+    "d": "minValue()"
+  },
+  "correctOption": "a",
+  "level": 4,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594813+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aae5"
+  },
+  "question": "Worst Case Time complexity of accessing an element from a Linked List",
+  "options": {
+    "a": "O(n)",
+    "b": "O(nlogn)",
+    "c": "O(n^2)",
+    "d": "O(log n)"
+  },
+  "correctOption": "a",
+  "level": 4,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594817+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aae6"
+  },
+  "question": "Which sorting algorithm has the best average-case time complexity?",
+  "options": {
+    "a": "Merge Sort",
+    "b": "Selection sort",
+    "c": "Insertion Sort",
+    "d": "Bubble sort"
+  },
+  "correctOption": "a",
+  "level": 4,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594821+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aae7"
+  },
+  "question": "Which machine learning algorithm is used for natural language processing tasks and can generate human-like text?",
+  "options": {
+    "a": "Recurrent Neural Networks (RNNs)",
+    "b": "Long Short-Term Memory (LSTMs)",
+    "c": "Transformers",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 4,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594825+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aae8"
+  },
+  "question": "Which machine learning algorithm is used for recommendation systems and can predict the preferences of users based on their past behavior?",
+  "options": {
+    "a": "Collaborative Filtering",
+    "b": "Content-Based Filtering",
+    "c": "Matrix Factorization",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 4,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594830+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aae9"
+  },
+  "question": "Which machine learning algorithm is used for anomaly detection and can identify outliers in a dataset?",
+  "options": {
+    "a": "Isolation Forest",
+    "b": "One-Class SVM",
+    "c": "Local Outlier Factor (LOF)",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 4,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594836+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaea"
+  },
+  "question": "Which machine learning algorithm is used for clustering data points into groups based on their similarity?",
+  "options": {
+    "a": "k-Means Clustering",
+    "b": "Hierarchical Clustering",
+    "c": "DBSCAN (Density-Based Spatial Clustering of Applications with Noise)",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 4,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594842+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaeb"
+  },
+  "question": "Which machine learning algorithm is used for dimensionality reduction and can capture the most important features in a dataset?",
+  "options": {
+    "a": "Principal Component Analysis (PCA)",
+    "b": "Linear Discriminant Analysis (LDA)",
+    "c": "t-SNE (t-Distributed Stochastic Neighbor Embedding)",
+    "d": "Autoencoders"
+  },
+  "correctOption": "a",
+  "level": 4,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594847+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaec"
+  },
+  "question": "Which machine learning algorithm is commonly used for classification tasks and is based on finding the best hyperplane that separates data points into different classes?",
+  "options": {
+    "a": "Decision Trees",
+    "b": "Support Vector Machines (SVM)",
+    "c": "Random Forest",
+    "d": "k-Nearest Neighbors (k-NN)"
+  },
+  "correctOption": "b",
+  "level": 4,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594852+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaed"
+  },
+  "question": "Which if the following is/are the levels of implementation of data structure ?",
+  "options": {
+    "a": "Abstract level",
+    "b": "Application level",
+    "c": "Implementation level",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594857+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaee"
+  },
+  "question": "Which machine learning algorithm is inspired by the behavior of neurons in the human brain?",
+  "options": {
+    "a": "Decision Trees",
+    "b": "k-Nearest Neighbors (k-NN)",
+    "c": "Support Vector Machines (SVM)",
+    "d": "Artificial Neural Networks (ANN)"
+  },
+  "correctOption": "d",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594863+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaef"
+  },
+  "question": "Which type of machine learning algorithm is trained on labeled data to make predictions on new unseen data?",
+  "options": {
+    "a": "Unsupervised Learning",
+    "b": "Reinforcement Learning",
+    "c": "Semi-supervised Learning",
+    "d": "Supervised Learning"
+  },
+  "correctOption": "d",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594867+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaf0"
+  },
+  "question": "The loss function in a machine learning model measures:",
+  "options": {
+    "a": "The number of features used in the model",
+    "b": "The complexity of the model",
+    "c": "The difference between predicted and actual values",
+    "d": "The time taken to train the model"
+  },
+  "correctOption": "c",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594890+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaf1"
+  },
+  "question": "Which of the following is not a valid loop statement in Python?",
+  "options": {
+    "a": "for",
+    "b": "while",
+    "c": "do-while",
+    "d": "None of the above"
+  },
+  "correctOption": "c",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594896+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaf2"
+  },
+  "question": "Which of the following is not a valid HTTP method?",
+  "options": {
+    "a": "GET",
+    "b": "POST",
+    "c": "PUT",
+    "d": "EXECUTE"
+  },
+  "correctOption": "d",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594900+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaf3"
+  },
+  "question": "Which of the following is not a fundamental data type in C?",
+  "options": {
+    "a": "int",
+    "b": "String",
+    "c": "double",
+    "d": "float"
+  },
+  "correctOption": "b",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594904+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaf4"
+  },
+  "question": "Which of the following is not a valid normalization form?",
+  "options": {
+    "a": "1NF",
+    "b": "2NF",
+    "c": "3NF",
+    "d": "All of the above"
+  },
+  "correctOption": "d",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594910+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaf5"
+  },
+  "question": "In unsupervised learning the primary task is:",
+  "options": {
+    "a": "Predicting an output value based on input data",
+    "b": "Discovering patterns or structures in data",
+    "c": "Maximizing cumulative rewards through interactions with the environment",
+    "d": "Learning from expert demonstrations"
+  },
+  "correctOption": "b",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594915+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaf6"
+  },
+  "question": "A binary search tree whose left subtree and right subtree differ in hight by at most 1 unit is called ?",
+  "options": {
+    "a": "AVL tree",
+    "b": "Red-black tree",
+    "c": "Lemma tree",
+    "d": "None of the above"
+  },
+  "correctOption": "a",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594919+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaf7"
+  },
+  "question": "Which of the following is not a valid access specifier in Java?",
+  "options": {
+    "a": "private",
+    "b": "public",
+    "c": "internal",
+    "d": "protected"
+  },
+  "correctOption": "c",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594924+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaf8"
+  },
+  "question": "Which sorting algorithm is known for its stability?",
+  "options": {
+    "a": "Merge Sort",
+    "b": "Selection sort",
+    "c": "Quick Sort",
+    "d": "Insertion Sort"
+  },
+  "correctOption": "a",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594928+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaf9"
+  },
+  "question": "In a binary search tree which traversal visits the nodes in ascending order?",
+  "options": {
+    "a": "Preorder",
+    "b": "Inorder",
+    "c": "Postorder",
+    "d": "Levelorder"
+  },
+  "correctOption": "b",
+  "level": 5,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594932+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aafa"
+  },
+  "question": "Which of the following is not a programming language?",
+  "options": {
+    "a": "Python",
+    "b": "C++",
+    "c": "ASCII",
+    "d": "Java"
+  },
+  "correctOption": "c",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594936+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aafb"
+  },
+  "question": "Which Experiment says that light is a wave?",
+  "options": {
+    "a": "young's double slith Experiment",
+    "b": "Fizeu's method",
+    "c": "compton scattering",
+    "d": "Michel-Morley Experiment"
+  },
+  "correctOption": "a",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594941+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aafc"
+  },
+  "question": "Which of the following is not a valid access specifier in Java?",
+  "options": {
+    "a": "public",
+    "b": "private",
+    "c": "protected",
+    "d": "internal"
+  },
+  "correctOption": "d",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594945+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aafd"
+  },
+  "question": "Which of the following is not a data structure?",
+  "options": {
+    "a": "Algorithm",
+    "b": "Stack",
+    "c": "Linked List",
+    "d": "Array"
+  },
+  "correctOption": "a",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594949+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aafe"
+  },
+  "question": "Which of the following is not a type of search algorithm?",
+  "options": {
+    "a": "Binary search",
+    "b": "Linear search",
+    "c": "Depth-first search",
+    "d": "None of the above"
+  },
+  "correctOption": "d",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594953+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25aaff"
+  },
+  "question": "Which of the following is not a principle of object-oriented programming?",
+  "options": {
+    "a": "Encapsulation",
+    "b": "Inheritance",
+    "c": "Polymorphism",
+    "d": "Multiprocessing"
+  },
+  "correctOption": "d",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594957+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25ab00"
+  },
+  "question": "Which of the following is not a type of network?",
+  "options": {
+    "a": "LAN",
+    "b": "MAN",
+    "c": "WAN",
+    "d": "CAN"
+  },
+  "correctOption": "d",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594961+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25ab01"
+  },
+  "question": "Which of the following is not a type of cloud computing?",
+  "options": {
+    "a": "IaaS",
+    "b": "Paas",
+    "c": "Saas",
+    "d": "Laas"
+  },
+  "correctOption": "d",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594969+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25ab02"
+  },
+  "question": "Which of the following is not a type of malware?",
+  "options": {
+    "a": "Worm",
+    "b": "Virus",
+    "c": "Trojan horse",
+    "d": "Firewall"
+  },
+  "correctOption": "d",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594973+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25ab03"
+  },
+  "question": "Which of the following is not a type of software testing?",
+  "options": {
+    "a": "Unit testing",
+    "b": "System testing",
+    "c": "Integration testing",
+    "d": "Functional testing"
+  },
+  "correctOption": "d",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594977+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25ab04"
+  },
+  "question": "Which of the following is not a type of virtualization?",
+  "options": {
+    "a": " Server virtualization",
+    "b": "Desktop virtualization",
+    "c": "Network virtualization",
+    "d": "None of the above"
+  },
+  "correctOption": "d",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594983+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25ab05"
+  },
+  "question": "In the context of databases what does ACID stand for?",
+  "options": {
+    "a": "Atomicity Consistency Isolation Durability",
+    "b": "Access Consistency Integrity Database",
+    "c": "Atomicity Completeness Isolation Durability",
+    "d": " Availability Concurrency Integrity Durability"
+  },
+  "correctOption": "a",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594987+00:00"
+},
+{
+  "_id": {
+    "$oid": "6929d22061bdb13a2f25ab06"
+  },
+  "question": "In the context of computer networks what does TCP stand for?",
+  "options": {
+    "a": "Transmission Control Protocol",
+    "b": "Transfer Connected Protocol",
+    "c": "Transformative Connecting Protocol",
+    "d": "Transparent Connectivity Protocol"
+  },
+  "correctOption": "a",
+  "level": 6,
+  "subject": "Data Structures",
+  "topic": "General",
+  "createdBy": "system_default",
+  "createdAt": "2025-11-28T16:37:27.594992+00:00"
+}]
